@@ -1,0 +1,100 @@
+<h1>Part 1 Declaring Functions
+</h1>
+<script>
+
+    //Task 1
+   function startCooking() {
+       console.log("Let's Cook Something Delicious!");
+   }
+
+   //Task 2
+   function ingredientsCount() {
+       let eggs = 4;
+       let tomatoes = 3;
+       let sum = eggs + tomatoes;
+
+       console.log(sum);
+   }
+
+   //Task 3
+   startCooking();
+   ingredientsCount();
+</script>
+
+<h2>Function Parameters and Arguments
+</h2>
+<script>
+
+   //Task 1 and Task 3
+   function addIngredient(ingredient = " Unknown Ingredient", amount) {
+       console.log("Added " + amount + ingredient);
+   }
+  
+    //TAsk 2
+   addIngredient(" cup flour", 1);
+   addIngredient(" grams chocolate ", 250);
+   addIngredient(" eggs", 6);
+
+   addIngredient();// Task 3
+
+</script>
+
+<script>
+   //task 1
+   function caloriesPerServing(serving) {
+       return serving * 150;
+   }
+   //task 2
+   let cal = caloriesPerServing(2);
+   console.log("Calories for 2 servings:", cal);
+
+   //task 3
+   function isHealthy(calories) {
+       return calories < 500;
+   }
+   //task 4
+   console.log("Is 300 calories healthy?", isHealthy(300)); 
+   console.log("Is 600 calories healthy?", isHealthy(600)); 
+</script>
+
+<script>
+   //task 1
+   function multiplyServings(servings, guests){
+       return servings * guests;
+   }
+   //task 2
+   function recipeTotal(servings, guests){
+       let total = multiplyServings(servings, guests) * 150;
+           total += 20;
+       return total;
+   }
+   //task 3
+   console.log(recipeTotal(2, 4));
+</script>
+
+<script>
+   //task 1
+   let appName = "Cooking Master";
+   
+   //task 2
+   function printApp() {
+       console.log(appName);
+
+       let dish = "Pasta";
+       console.log(dish)
+   }
+   printApp();
+    //console.log(dish); this error local variables cannot be accessed outside the function.
+
+
+   //task 4
+   // global variables are accessible anywhere.
+// local variables (inside functions) cannot be accessed outside the function.
+
+</script>
+
+<script>
+   console.log("Before declaration:", ingredient); // undefined (hoisted)
+   var ingredient = "Tomato Sauce";
+   console.log("After declaration:", ingredient);
+</script>
